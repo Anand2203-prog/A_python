@@ -1,0 +1,84 @@
+# 1. Reverse a string
+def reverse_string(s):
+    return s[::-1]
+
+
+# 2. Check if a string is a palindrome
+def is_palindrome(s):
+    return s == s[::-1]
+
+
+# 3. Recursive factorial
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    return n * factorial(n - 1)
+
+
+# 4. Count vowels in a string
+def count_vowels(s):
+    vowels = "aeiouAEIOU"
+    count = 0
+    for ch in s:
+        if ch in vowels:
+            count += 1
+    return count
+
+
+# 5. Find the largest number in a list
+def largest_number(lst):
+    if not lst:
+        return None
+    max_val = lst[0]
+    for num in lst:
+        if num > max_val:
+            max_val = num
+    return max_val
+
+
+# 6. Check if a number is prime
+def is_prime(n):
+    if n <= 1:
+        return False
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+
+
+# 7. Sum of digits of a number
+def sum_of_digits(n):
+    total = 0
+    while n > 0:
+        total += n % 10
+        n //= 10
+    return total
+
+
+# 8. Generate first n Fibonacci numbers
+def fibonacci(n):
+    fib = []
+    a, b = 0, 1
+    for _ in range(n):
+        fib.append(a)
+        a, b = b, a + b
+    return fib
+
+
+# 9. Remove duplicates from list while keeping order
+def remove_duplicates(lst):
+    seen = set()
+    result = []
+    for item in lst:
+        if item not in seen:
+            seen.add(item)
+            result.append(item)
+    return result
+
+
+# 10. Find length of string without using len()
+def string_length(s):
+    count = 0
+    for _ in s:
+        count += 1
+    return count
